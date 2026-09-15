@@ -180,10 +180,10 @@ GPA: 7.34 / 10
 
 ## > languages
 
-- 🇪🇸 Spanish — Native
-- 🇬🇧 Galician — Native
-- 🇬🇧 English — C1 (Trinity) / B2 (Cambridge)
-- 🏴 Catalan — Basic
+- Spanish — Native
+- Galician — Native
+- English — C1 (Trinity) / B2 (Cambridge)
+- Catalan — Basic
 
 ---
 
