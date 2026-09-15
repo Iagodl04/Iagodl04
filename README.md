@@ -122,8 +122,6 @@ A self-hosted ecosystem for developing, deploying, and maintaining web applicati
 
 `Proxmox` `Docker` `Supabase` `Gitea` `Ollama` `WireGuard` `React`
 
-[🔗 Explore Repository](#) · [📺 Watch Demo](#)
-
 ---
 
 ### 🧠 Mi Cerebro Digital (CPP)
@@ -139,8 +137,6 @@ A **Private Personal Cloud (CPP)** that transforms passive storage into an activ
 
 `Raspberry Pi` `Docker` `Immich` `Paperless-ngx` `Ollama` `Leaflet.js` `Tailwind`
 
-[🔗 Explore Repository](#) · [📺 Watch Demo](#)
-
 ---
 
 ### 📸 PhotoContest
@@ -149,8 +145,6 @@ A **Private Personal Cloud (CPP)** that transforms passive storage into an activ
 A real-time web application where users upload photos, vote across categories, and see live rankings. Fully hosted on a private cloud with self-hosted Supabase backend.
 
 `React` `TypeScript` `Vite` `Tailwind` `Supabase` `Docker`
-
-[🔗 Explore Repository](#) · [🌐 Live Demo](https://photocontest.iagodl.es)
 
 ---
 
@@ -180,13 +174,6 @@ A real-time web application where users upload photos, vote across categories, a
 *Universitat Politècnica de Catalunya (UPC) — FIB*
 `Sept 2022 – June 2026 · Barcelona, Spain`
 GPA: 7.34 / 10
-
----
-
-## > certifications_in_progress
-
-- 🎓 **Red Hat Certified System Administrator (RHCSA – EX200)**
-- 🎓 **Cambridge B2 / Trinity C1** — English
 
 ---
 
