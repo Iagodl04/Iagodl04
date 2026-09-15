@@ -33,6 +33,7 @@ currently_exploring:
   - Red Hat Certified System Administrator (EX200)
   - Infrastructure as Code
   - Self-hosted AI workflows
+  - App development (Java)
 
 home_infra: Proxmox VE
 ```
