@@ -68,18 +68,18 @@ home_infra: Proxmox · Docker · MikroTik
 ## `> system_status`
 
 ```text
-╔════════════════════════════════════════════════════════════════════════╗
-║  IAGODL04 // SYSTEM STATUS                             LIVE TELEMETRY  ║
-╠════════════════════════════════════════════════════════════════════════╣
-║  ● CLOUD & PLATFORM       ONLINE   │  AKS + OPENSHIFT + K8S            ║
-║  ● CONTAINERS             ACTIVE   │  HELM + DOCKER + PODMAN           ║
-║  ● BUSINESS AUTOMATION    ACTIVE   │  BAMOE/DMOE + ODM + CP4BA         ║
-║  ● CERTIFICATION          PENDING  │  OPENSHIFT EX280                  ║
-║  ● LOCAL AI & HOMELAB     ONLINE   │  PROXMOX + OLLAMA                 ║
-╠────────────────────────────────────────────────────────────────────────╣
-║  LOAD      ████████████████░░░░░░  NOMINAL                             ║
-║  SAAS      ░░░░░░░░░░░░░░░░░░░░░░  0% (SELF-HOSTED)                    ║
-╚════════════════════════════════════════════════════════════════════════╝
++------------------------------------------------------------------------+
+|  IAGODL04 // SYSTEM STATUS                             LIVE TELEMETRY  |
++------------------------------------------------------------------------+
+|  [ONLINE]  CLOUD & PLATFORM     |  AKS + OPENSHIFT + K8S               |
+|  [ACTIVE]  CONTAINERS           |  HELM + DOCKER + PODMAN              |
+|  [ACTIVE]  BUSINESS AUTOMATION  |  BAMOE/DMOE + ODM + CP4BA            |
+|  [PENDING] CERTIFICATION        |  OPENSHIFT EX280                     |
+|  [ONLINE]  LOCAL AI & HOMELAB   |  PROXMOX + OLLAMA                    |
++------------------------------------------------------------------------+
+|  LOAD      [################......]  NOMINAL                           |
+|  SAAS      [......................]  0% (SELF-HOSTED)                  |
++------------------------------------------------------------------------+
 ```
 
 ---
