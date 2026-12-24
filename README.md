@@ -30,7 +30,6 @@
   <a href="#-featured_projects"><code>projects</code></a> ·
   <a href="#-experience"><code>experience</code></a> ·
   <a href="#-credentials_&_education"><code>credentials</code></a> ·
-  <a href="#-github_stats"><code>stats</code></a>
 </p>
 
 </div>
