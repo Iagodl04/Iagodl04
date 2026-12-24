@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052FAD,50:0078D4,100:0D1117&height=210&section=header&text=iago-dl&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26%20Platform%20Engineer%20%C2%B7%20OpenShift%20%C2%B7%20AKS%20%C2%B7%20Business%20Automation%20%C2%B7%20Local%20AI&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="iago-dl header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052FAD,50:0078D4,100:0D1117&height=210&section=header&text=iagodl04&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26%20Platform%20Engineer%20-%20OpenShift%20-%20AKS%20-%20Business%20Automation%20-%20Local%20AI&descAlignY=62&descSize=16" width="100%" alt="iagodl04 header" />
 
 <!-- Animated Typing Subtitle -->
-<a href="https://github.com/iago-dl">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=%24+automating+enterprise+platforms+on+AKS+%26+OpenShift;%24+self-hosting+everything+on+Proxmox+%2B+Docker;%24+running+local+AI+with+full+data+sovereignty;%24+SaaS+usage%3A+0%25+(self-hosted+by+design)" alt="Typing SVG" />
+<a href="https://github.com/iagodl04">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=%24+automating+enterprise+platforms+on+AKS+%26+OpenShift;%24+self-hosting+everything+on+Proxmox+%2B+Docker;%24+running+local+AI+with+full+data+sovereignty;%24+SaaS+usage%3A+0%25+(self-hosted+by+design)" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Location-A%20Coru%C3%B1a%2C%20Spain-0078D4?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=iago-dl&label=Profile+views&color=052FAD&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=iagodl04&label=Profile+views&color=052FAD&style=flat-square" alt="Profile views" />
 </p>
 
 </div>
@@ -69,7 +69,7 @@ home_infra: Proxmox · Docker · MikroTik
 
 ```text
 ╔════════════════════════════════════════════════════════════════════════╗
-║  IAGO-DL // SYSTEM STATUS                              LIVE TELEMETRY  ║
+║  IAGODL04 // SYSTEM STATUS                             LIVE TELEMETRY  ║
 ╠════════════════════════════════════════════════════════════════════════╣
 ║  ● CLOUD & PLATFORM       ONLINE   │  AKS + OPENSHIFT + K8S            ║
 ║  ● CONTAINERS             ACTIVE   │  HELM + DOCKER + PODMAN           ║
@@ -257,12 +257,12 @@ GPA: `7.34 / 10`
 ## `> github_stats`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iago-dl&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=0078D4" alt="iago-dl GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iago-dl&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iagodl04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=0078D4" alt="iagodl04 GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iagodl04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=iago-dl&theme=tokyonight&hide_border=true&background=0D1117&ring=0078D4&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=iagodl04&theme=tokyonight&hide_border=true&background=0D1117&ring=0078D4&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
 </div>
 
 ---
