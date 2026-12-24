@@ -1,25 +1,36 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052FAD,50:0078D4,100:0D1117&height=210&section=header&text=iagodl04&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20and%20Business%20Automation%20Engineer%20-%20Red%20Hat%20OpenShift%20-%20IBM%20BAMOE%20-%20ODM%20-%20Process%20Mining&descAlignY=62&descSize=14" width="100%" alt="iagodl04 header" />
+<!-- Header Banner (no %26 to avoid XML parse errors) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052FAD,50:0078D4,100:0D1117&height=220&section=header&text=iagodl04&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20and%20Business%20Automation%20Engineer%20-%20Red%20Hat%20OpenShift%20-%20IBM%20BAMOE%20-%20ODM%20-%20Process%20Mining&descAlignY=63&descSize=14" width="100%" alt="iagodl04 header" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/iagodl04">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=%24+automating+enterprise+platforms+on+AKS+%26+OpenShift;%24+self-hosting+everything+on+Proxmox+%2B+Docker;%24+running+local+AI+with+full+data+sovereignty;%24+SaaS+usage%3A+0%25+(self-hosted+by+design)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=820&lines=%24+automating+enterprise+platforms+on+AKS+%26+OpenShift;%24+self-hosting+everything+on+Proxmox+%2B+Docker;%24+running+local+AI+with+full+data+sovereignty;%24+SaaS+usage%3A+0%25+(self-hosted+by+design)" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-<!-- Quick Badges -->
+<!-- Quick Action Badges -->
 <p>
   <a href="https://www.linkedin.com/in/iago-díaz-lamas-001965269">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:iago07dl@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Location-A%20Coru%C3%B1a%2C%20Spain-0078D4?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=iagodl04&label=Profile+views&color=052FAD&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Location-A%20Coru%C3%B1a%2C%20Spain-0078D4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=iagodl04&label=Profile+views&color=052FAD&style=for-the-badge" alt="Profile views" />
+</p>
+
+<!-- Quick Navigation Anchor Bar -->
+<p>
+  <a href="#-whoami"><code>whoami</code></a> ·
+  <a href="#-system_status"><code>status</code></a> ·
+  <a href="#-tech_stack"><code>stack</code></a> ·
+  <a href="#-featured_projects"><code>projects</code></a> ·
+  <a href="#-experience"><code>experience</code></a> ·
+  <a href="#-credentials_&_education"><code>credentials</code></a> ·
+  <a href="#-github_stats"><code>stats</code></a>
 </p>
 
 </div>
@@ -30,7 +41,7 @@
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="56%" valign="top">
 
 I'm **Iago Díaz Lamas**, a Computer Engineer graduated from **UPC (FIB)** working as a **Consultant** at **Datastelia S.L.** (embedded within **IBM Technology Expert Labs**).
 
@@ -39,7 +50,7 @@ My work focuses on deploying, automating, and operating enterprise **cloud-nativ
 Outside work, I design **private cloud architectures**, **self-hosted ecosystems**, and **local AI workflows**, exploring the intersection of **containerization**, **automation**, **data sovereignty**, and **edge computing**.
 
 </td>
-<td width="45%" valign="top">
+<td width="44%" valign="top">
 
 ```yaml
 role: Consultant — Cloud & Business Automation
@@ -68,18 +79,18 @@ home_infra: Proxmox · Docker · MikroTik
 ## `> system_status`
 
 ```text
-+------------------------------------------------------------------------+
-|  IAGODL04 // SYSTEM STATUS                             LIVE TELEMETRY  |
-+------------------------------------------------------------------------+
-|  [ONLINE]  CLOUD & PLATFORM     |  AKS + OPENSHIFT + K8S               |
-|  [ACTIVE]  CONTAINERS           |  HELM + DOCKER + PODMAN              |
-|  [ACTIVE]  BUSINESS AUTOMATION  |  BAMOE/DMOE + ODM + CP4BA            |
-|  [PENDING] CERTIFICATION        |  OPENSHIFT EX280                     |
-|  [ONLINE]  LOCAL AI & HOMELAB   |  PROXMOX + OLLAMA                    |
-+------------------------------------------------------------------------+
-|  LOAD      [################......]  NOMINAL                           |
-|  SAAS      [......................]  0% (SELF-HOSTED)                  |
-+------------------------------------------------------------------------+
++----------------------------------------------------------------------------+
+|  IAGODL04 // SYSTEM STATUS                                 LIVE TELEMETRY  |
++----------------------------------------------------------------------------+
+|  [ONLINE]   CLOUD & PLATFORM      |  AZURE AKS + OPENSHIFT + KUBERNETES    |
+|  [ACTIVE]   CONTAINERS            |  HELM + DOCKER + PODMAN                |
+|  [ACTIVE]   BUSINESS AUTOMATION   |  BAMOE/DMOE + ODM + PROCESS MINING     |
+|  [PENDING]  CERTIFICATION         |  RED HAT OPENSHIFT ADMIN (EX280)       |
+|  [ONLINE]   LOCAL AI & HOMELAB    |  PROXMOX VE + OLLAMA + MIKROTIK        |
++----------------------------------------------------------------------------+
+|  LOAD       [################......]  NOMINAL                              |
+|  SAAS       [......................]  0% (SELF-HOSTED BY DESIGN)           |
++----------------------------------------------------------------------------+
 ```
 
 ---
@@ -88,41 +99,12 @@ home_infra: Proxmox · Docker · MikroTik
 
 <div align="center">
 
-#### Cloud, Containers & Platform
-![Azure AKS](https://img.shields.io/badge/Azure_AKS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Red Hat OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-#### Enterprise Business Automation & Identity
-![IBM BAMOE](https://img.shields.io/badge/IBM_BAMOE_/_DMOE-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![IBM ODM](https://img.shields.io/badge/IBM_ODM-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![IBM Process Mining](https://img.shields.io/badge/Process_Mining-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![IBM CP4BA](https://img.shields.io/badge/IBM_CP4BA-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak_SSO-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
-
-#### Programming & Scripting
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-#### Self-Hosting, Networking & Local AI
-![Nginx](https://img.shields.io/badge/Nginx_Proxy_Manager-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnels-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
-![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Qwen](https://img.shields.io/badge/Qwen_2.5-6E4AFF?style=for-the-badge&logo=alibabacloud&logoColor=white)
-![Gitea](https://img.shields.io/badge/Gitea-609926?style=for-the-badge&logo=gitea&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Let's Encrypt](https://img.shields.io/badge/Let's_Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white)
+| Domain | Technologies |
+| :--- | :--- |
+| **Cloud, Containers & Platform** | ![Azure AKS](https://img.shields.io/badge/Azure_AKS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Red Hat OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white) ![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) |
+| **Business Automation & Identity** | ![IBM BAMOE](https://img.shields.io/badge/IBM_BAMOE_/_DMOE-052FAD?style=for-the-badge&logo=ibm&logoColor=white) ![IBM ODM](https://img.shields.io/badge/IBM_ODM-052FAD?style=for-the-badge&logo=ibm&logoColor=white) ![IBM Process Mining](https://img.shields.io/badge/Process_Mining-052FAD?style=for-the-badge&logo=ibm&logoColor=white) ![IBM CP4BA](https://img.shields.io/badge/IBM_CP4BA-052FAD?style=for-the-badge&logo=ibm&logoColor=white) ![Keycloak](https://img.shields.io/badge/Keycloak_SSO-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white) |
+| **Programming & Scripting** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) |
+| **Self-Hosting, Network & Local AI** | ![Nginx](https://img.shields.io/badge/Nginx_Proxy_Manager-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnels-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white) ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Qwen](https://img.shields.io/badge/Qwen_2.5-6E4AFF?style=for-the-badge&logo=alibabacloud&logoColor=white) ![Gitea](https://img.shields.io/badge/Gitea-609926?style=for-the-badge&logo=gitea&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Let's Encrypt](https://img.shields.io/badge/Let's_Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white) |
 
 </div>
 
@@ -151,7 +133,7 @@ home_infra: Proxmox · Docker · MikroTik
 
 Self-hosted ecosystem for developing, deploying, and maintaining web apps with **full data sovereignty**.
 
-- 4-layer architecture: `Network → VM → Virtualization → Physical`
+- 4-layer architecture: `Network -> VM -> Virtualization -> Physical`
 - Complete CI/CD pipeline with **Gitea webhooks + aaPanel + Portainer**
 - Local AI assistant (**Ollama + Qwen 2.5**) integrated in VS Code Server
 - Validated through **PhotoContest**
@@ -201,6 +183,37 @@ Real-time web application where users upload photos, vote across categories, and
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>🖥️ Click to expand Homelab Architecture Diagram (<code>iagodl.es</code>)</b></summary>
+<br/>
+
+```text
+                      [ Internet / Remote Clients ]
+                                   |
+            +----------------------+----------------------+
+            |                                             |
+   [ Cloudflare Tunnel ]                           [ WireGuard VPN ]
+            |                                             |
+            +----------------------+----------------------+
+                                   |
+                    [ MikroTik hAP mini / RouterOS ]
+                                   |
+                    [ Nginx Proxy Manager + TLS ]
+                    (Let's Encrypt Wildcard Certs)
+                                   |
+              +--------------------+--------------------+
+              |                                         |
+     [ Proxmox VE Node ]                      [ Local DNS / AdBlock ]
+              |                                     ( Pi-hole )
+  +-----------+-----------+-----------+
+  |           |           |           |
+[ Immich ] [ Nextcloud ] [ Home ] [ Minecraft ]
+  PG16 +    Paperless   Assistant   Paper Srv
+  Redis     Firefly III            (itzg/mc)
+```
+
+</details>
 
 ---
 
@@ -263,6 +276,12 @@ GPA: `7.34 / 10`
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=iagodl04&theme=tokyonight&hide_border=true&background=0D1117&ring=0078D4&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iagodl04&bg_color=0D1117&color=58A6FF&line=0078D4&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
 
 ---
