@@ -267,25 +267,6 @@ GPA: `7.34 / 10`
 
 ---
 
-## `> github_stats`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iagodl04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=0078D4" alt="iagodl04 GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iagodl04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=iagodl04&theme=tokyonight&hide_border=true&background=0D1117&ring=0078D4&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iagodl04&bg_color=0D1117&color=58A6FF&line=0078D4&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-
----
-
 <div align="center">
   <p><em>"Turning complex processes into scalable, private, and automated solutions."</em></p>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0078D4,100:052FAD&height=110&section=footer" width="100%" alt="footer" />
