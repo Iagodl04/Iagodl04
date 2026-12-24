@@ -29,7 +29,7 @@
   <a href="#-tech_stack"><code>stack</code></a> ·
   <a href="#-featured_projects"><code>projects</code></a> ·
   <a href="#-experience"><code>experience</code></a> ·
-  <a href="#-credentials_&_education"><code>credentials</code></a> ·
+  <a href="#-credentials_&_education"><code>credentials</code></a>
 </p>
 
 </div>
