@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052FAD,50:0078D4,100:0D1117&height=210&section=header&text=iagodl04&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20and%20Platform%20Engineer%20-%20OpenShift%20-%20AKS%20-%20Business%20Automation%20-%20Local%20AI&descAlignY=62&descSize=16" width="100%" alt="iagodl04 header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052FAD,50:0078D4,100:0D1117&height=210&section=header&text=iagodl04&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20and%20Business%20Automation%20Engineer%20-%20Red%20Hat%20OpenShift%20-%20IBM%20BAMOE%20-%20ODM%20-%20Process%20Mining&descAlignY=62&descSize=14" width="100%" alt="iagodl04 header" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/iagodl04">
